@@ -1,0 +1,33 @@
+{
+ "total_cases": 760,
+ "train": 640,
+ "holdout": 120,
+ "by_category": {
+  "workplace": 85,
+  "document": 240,
+  "tool_calling": 80,
+  "hle": 120,
+  "omniscience": 120,
+  "symmetry": 115
+ },
+ "question_types": {
+  "choice": 815,
+  "score": 167,
+  "noul": 480
+ },
+ "verified_cases": 760,
+ "verified_rate": 1.0,
+ "teacher": "deepseek/deepseek-v4.1-flash-1214-free",
+ "teacher_stats": {
+  "calls": 5,
+  "net_errors": 0,
+  "parse_failures": 0,
+  "rejected": 0,
+  "rubric_mismatch": 0,
+  "teacher_batches_failed": 1,
+  "http_429": 5,
+  "rubric_fallback": 20
+ },
+ "seed": 42,
+ "ts": "2026-12-28T05:30:58.019024+00:00"
+}
