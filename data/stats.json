@@ -1,33 +1,54 @@
 {
- "total_cases": 760,
- "train": 640,
- "holdout": 120,
+ "total_cases": 10454,
+ "train": 9448,
+ "holdout": 1006,
  "by_category": {
-  "workplace": 85,
-  "document": 240,
-  "tool_calling": 80,
-  "hle": 120,
-  "omniscience": 120,
-  "symmetry": 115
+  "symmetry": 1529,
+  "workplace": 1575,
+  "document": 3150,
+  "hle": 1575,
+  "omniscience": 1575,
+  "tool_calling": 1050
  },
  "question_types": {
-  "choice": 815,
-  "score": 167,
-  "noul": 480
+  "choice": 11732,
+  "score": 2933,
+  "noul": 7641
  },
- "verified_cases": 760,
+ "total_questions": 22306,
+ "verified_cases": 10454,
  "verified_rate": 1.0,
+ "exact_duplicates_removed": 46,
+ "unique_templates": 239,
+ "templates_by_category": {
+  "symmetry": 119,
+  "workplace": 40,
+  "document": 14,
+  "hle": 17,
+  "omniscience": 5,
+  "tool": 44
+ },
+ "max_template_share": 0.0459,
+ "near_dup_normalized_groups": 5635,
+ "near_dup_max_group": 107,
+ "calibration_maxprob_bins": {
+  "0.5": 200,
+  "0.6": 679,
+  "0.7": 1230,
+  "0.8": 6674,
+  "0.9": 10590
+ },
  "teacher": "deepseek/deepseek-v4.1-flash-1214-free",
  "teacher_stats": {
-  "calls": 5,
+  "calls": 15,
   "net_errors": 0,
   "parse_failures": 0,
   "rejected": 0,
   "rubric_mismatch": 0,
-  "teacher_batches_failed": 1,
-  "http_429": 5,
-  "rubric_fallback": 20
+  "teacher_batches_failed": 0,
+  "teacher_calibrated": 300,
+  "http_429": 8
  },
- "seed": 42,
- "ts": "2026-12-28T05:30:58.019024+00:00"
+ "seed": 20261228,
+ "ts": "2026-12-28T07:00:58.610203+00:00"
 }
